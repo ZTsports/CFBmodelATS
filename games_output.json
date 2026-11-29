@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:22:12.384345+00:00",
+  "last_updated": "2026-11-29T05:39:19.158566+00:00",
   "games_count": 272,
   "games": [
     {
@@ -30,13 +30,13 @@
       "home_team": "Liberty",
       "away_team": "Sam Houston",
       "start_date": "",
-      "draftkings_line": "Liberty -12.5"
+      "draftkings_line": "Liberty -13.5"
     },
     {
       "home_team": "UTSA",
       "away_team": "South Florida",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "UTSA -7.5"
     },
     {
       "home_team": "Arkansas State",
@@ -108,7 +108,7 @@
       "home_team": "Washington",
       "away_team": "Iowa",
       "start_date": "",
-      "draftkings_line": "Washington -3.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "San Jos\u00e9 State",
@@ -120,13 +120,13 @@
       "home_team": "Utah State",
       "away_team": "Washington State",
       "start_date": "",
-      "draftkings_line": "Utah State +7.5"
+      "draftkings_line": "Utah State -16.5"
     },
     {
       "home_team": "BYU",
       "away_team": "Iowa State",
       "start_date": "",
-      "draftkings_line": "BYU -25.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Maine Maritime",
@@ -270,7 +270,7 @@
       "home_team": "Oklahoma State",
       "away_team": "UCF",
       "start_date": "",
-      "draftkings_line": "Oklahoma State -6.0"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Pittsburgh",
@@ -282,13 +282,13 @@
       "home_team": "Bowling Green",
       "away_team": "Sacramento State",
       "start_date": "",
-      "draftkings_line": "Bowling Green -2.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Army",
       "away_team": "Tulane",
       "start_date": "",
-      "draftkings_line": "Army +1.5"
+      "draftkings_line": "Army -1.5"
     },
     {
       "home_team": "North Carolina A&T",
@@ -330,7 +330,7 @@
       "home_team": "Missouri",
       "away_team": "Texas A&M",
       "start_date": "",
-      "draftkings_line": "Missouri -2.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Catholic",
@@ -366,7 +366,7 @@
       "home_team": "Florida",
       "away_team": "South Carolina",
       "start_date": "",
-      "draftkings_line": "Florida +2.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Cornell",
@@ -1164,25 +1164,25 @@
       "home_team": "Oklahoma",
       "away_team": "Texas",
       "start_date": "",
-      "draftkings_line": "Oklahoma -6.0"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Oregon",
       "away_team": "UCLA",
       "start_date": "",
-      "draftkings_line": "Oregon -13.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Vanderbilt",
       "away_team": "Ole Miss",
       "start_date": "",
-      "draftkings_line": "Vanderbilt +13.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "California",
       "away_team": "Virginia Tech",
       "start_date": "",
-      "draftkings_line": "California +9.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Akron",
@@ -1224,7 +1224,7 @@
       "home_team": "North Texas",
       "away_team": "Charlotte",
       "start_date": "",
-      "draftkings_line": "North Texas -17.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Georgia Tech",
@@ -1500,7 +1500,7 @@
       "home_team": "UNLV",
       "away_team": "North Dakota State",
       "start_date": "",
-      "draftkings_line": "UNLV -4.0"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "UTEP",
@@ -1542,7 +1542,7 @@
       "home_team": "Virginia",
       "away_team": "Syracuse",
       "start_date": "",
-      "draftkings_line": "Virginia -16.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Louisiana Tech",
@@ -1560,19 +1560,19 @@
       "home_team": "Northern Illinois",
       "away_team": "Air Force",
       "start_date": "",
-      "draftkings_line": "Northern Illinois -10.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Alabama -13.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Utah",
       "away_team": "Kansas",
       "start_date": "",
-      "draftkings_line": "Utah +7.5"
+      "draftkings_line": "Utah -16.5"
     },
     {
       "home_team": "UT Rio Grande Valley",
@@ -1626,7 +1626,7 @@
       "home_team": "Fresno State",
       "away_team": "Boise State",
       "start_date": "",
-      "draftkings_line": "Fresno State -1.5"
+      "draftkings_line": "Fresno State +13.5"
     },
     {
       "home_team": "Arizona State",
