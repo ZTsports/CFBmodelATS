@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T06:13:06.419386+00:00",
+  "last_updated": "2026-12-01T01:03:58.553337+00:00",
   "games_count": 272,
   "games": [
     {
@@ -75,14 +75,14 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Marist",
-      "away_team": "Columbia",
+      "home_team": "Johnson C. Smith",
+      "away_team": "Shaw",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Johnson C. Smith",
-      "away_team": "Shaw",
+      "home_team": "Marist",
+      "away_team": "Columbia",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -105,8 +105,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Washington",
-      "away_team": "Iowa",
+      "home_team": "Utah State",
+      "away_team": "Washington State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -117,8 +117,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Utah State",
-      "away_team": "Washington State",
+      "home_team": "Washington",
+      "away_team": "Iowa",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -135,8 +135,128 @@
       "draftkings_line": "Line Pending"
     },
     {
+      "home_team": "Morgan State",
+      "away_team": "Robert Morris",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Buffalo State",
+      "away_team": "Rensselaer",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Maryville (TN)",
+      "away_team": "Sewanee",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Dayton",
+      "away_team": "Morehead State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Presbyterian",
+      "away_team": "Davidson",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Bowling Green",
+      "away_team": "Sacramento State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Yale",
+      "away_team": "Dartmouth",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Michigan Tech",
+      "away_team": "Grand Valley State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Carnegie Mellon",
+      "away_team": "Johns Hopkins",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "SUNY Morrisville",
+      "away_team": "Utica",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Dean",
+      "away_team": "Gallaudet",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "NC State",
+      "away_team": "Wake Forest",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Pittsburgh",
+      "away_team": "North Carolina",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Sacred Heart",
+      "away_team": "Stonehill",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Army",
+      "away_team": "Tulane",
+      "start_date": "",
+      "draftkings_line": "Army -1.5"
+    },
+    {
+      "home_team": "Catholic",
+      "away_team": "Susquehanna",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
       "home_team": "Moravian",
       "away_team": "Juniata",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Ohio Dominican",
+      "away_team": "Thomas More",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Brown",
+      "away_team": "Bryant",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Missouri",
+      "away_team": "Texas A&M",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "North Greenville",
+      "away_team": "Chowan",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -153,74 +273,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Alvernia",
-      "away_team": "Misericordia",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Buffalo State",
-      "away_team": "Rensselaer",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Dayton",
-      "away_team": "Morehead State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Michigan Tech",
-      "away_team": "Grand Valley State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "SUNY Morrisville",
-      "away_team": "Utica",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Carnegie Mellon",
-      "away_team": "Johns Hopkins",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "North Greenville",
-      "away_team": "Chowan",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Presbyterian",
-      "away_team": "Davidson",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Yale",
-      "away_team": "Dartmouth",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
       "home_team": "Charleston (WV)",
       "away_team": "Wheeling",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Kutztown",
-      "away_team": "Lackawanna",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Maryville (TN)",
-      "away_team": "Sewanee",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -231,26 +285,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "The Citadel",
-      "away_team": "East Tennessee State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Fitchburg State",
-      "away_team": "Worcester State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "NC State",
-      "away_team": "Wake Forest",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Mass Maritime",
-      "away_team": "Plymouth State",
+      "home_team": "Kutztown",
+      "away_team": "Lackawanna",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -261,8 +297,20 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Charleston Southern",
-      "away_team": "South Carolina State",
+      "home_team": "Wagner",
+      "away_team": "Princeton",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "North Carolina A&T",
+      "away_team": "New Hampshire",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Alvernia",
+      "away_team": "Misericordia",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -273,74 +321,26 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Pittsburgh",
-      "away_team": "North Carolina",
+      "home_team": "Charleston Southern",
+      "away_team": "South Carolina State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Bowling Green",
-      "away_team": "Sacramento State",
+      "home_team": "Mass Maritime",
+      "away_team": "Plymouth State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Army",
-      "away_team": "Tulane",
-      "start_date": "",
-      "draftkings_line": "Army -1.5"
-    },
-    {
-      "home_team": "North Carolina A&T",
-      "away_team": "New Hampshire",
+      "home_team": "Fitchburg State",
+      "away_team": "Worcester State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Wagner",
-      "away_team": "Princeton",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Brown",
-      "away_team": "Bryant",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Dean",
-      "away_team": "Gallaudet",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Morgan State",
-      "away_team": "Robert Morris",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Sacred Heart",
-      "away_team": "Stonehill",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Missouri",
-      "away_team": "Texas A&M",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Catholic",
-      "away_team": "Susquehanna",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Ohio Dominican",
-      "away_team": "Thomas More",
+      "home_team": "The Citadel",
+      "away_team": "East Tennessee State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -369,20 +369,104 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Cornell",
-      "away_team": "Harvard",
+      "home_team": "Delaware State",
+      "away_team": "Franklin Pierce",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Wayne State (MI)",
-      "away_team": "Roosevelt",
+      "home_team": "Alabama A&M",
+      "away_team": "Bethune-Cookman",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Washington and Lee",
+      "away_team": "Randolph Macon",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Delaware Valley",
+      "away_team": "FDU Florham",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Guilford",
+      "away_team": "Bridgewater",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Widener",
+      "away_team": "Albright",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "California (PA)",
+      "away_team": "Edinboro",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Central Connecticut",
+      "away_team": "American International",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Salisbury",
+      "away_team": "Rowan",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "SUNY Maritime",
+      "away_team": "Merchant Marine",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Case Western Reserve",
+      "away_team": "Saint Francis",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Butler",
+      "away_team": "San Diego",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "East Carolina",
+      "away_team": "Rice",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Trinity (CT)",
+      "away_team": "Hamilton",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Minnesota Duluth",
       "away_team": "Northern State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Wesleyan (CT)",
+      "away_team": "Colby",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Williams",
+      "away_team": "Bates",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -399,44 +483,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Central State",
-      "away_team": "Tuskegee",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Carson Newman",
-      "away_team": "Anderson (SC)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Case Western Reserve",
-      "away_team": "Saint Francis",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "North Carolina Central",
-      "away_team": "William & Mary",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "App State",
-      "away_team": "Old Dominion",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Wilkes",
-      "away_team": "Lycoming",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "UNC Pembroke",
-      "away_team": "Erskine",
+      "home_team": "Emory & Henry",
+      "away_team": "Mars Hill",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -447,44 +495,44 @@
       "draftkings_line": "Line Pending"
     },
     {
+      "home_team": "West Virginia State",
+      "away_team": "Concord",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
       "home_team": "Elizabeth City State",
       "away_team": "Lincoln (PA)",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Virginia State",
-      "away_team": "Livingstone",
+      "home_team": "Lebanon Valley",
+      "away_team": "Stevenson",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Delaware State",
-      "away_team": "Franklin Pierce",
+      "home_team": "Ithaca",
+      "away_team": "Rochester (NY)",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Alabama A&M",
-      "away_team": "Bethune-Cookman",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "California (PA)",
-      "away_team": "Edinboro",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "SUNY Maritime",
-      "away_team": "Merchant Marine",
+      "home_team": "Carson Newman",
+      "away_team": "Anderson (SC)",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Duquesne",
       "away_team": "Long Island University",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Crown",
+      "away_team": "Westminster (MO)",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -501,6 +549,72 @@
       "draftkings_line": "Line Pending"
     },
     {
+      "home_team": "Southern Virginia",
+      "away_team": "Brevard",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Virginia State",
+      "away_team": "Livingstone",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "North Carolina Central",
+      "away_team": "William & Mary",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "UNC Pembroke",
+      "away_team": "Erskine",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Greenville",
+      "away_team": "Martin Luther",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Chattanooga",
+      "away_team": "Samford",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Washburn",
+      "away_team": "Pittsburg State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Wilkes",
+      "away_team": "Lycoming",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Ouachita Baptist",
+      "away_team": "Southern Nazarene",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Saint Vincent",
+      "away_team": "Thiel",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Kean",
+      "away_team": "Christopher Newport",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
       "home_team": "Glenville State",
       "away_team": "Frostburg State",
       "start_date": "",
@@ -513,68 +627,14 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Illinois College",
-      "away_team": "Grinnell",
+      "home_team": "Wayne State (MI)",
+      "away_team": "Roosevelt",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Kean",
-      "away_team": "Christopher Newport",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "East Carolina",
-      "away_team": "Rice",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Southern Virginia",
-      "away_team": "Brevard",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Chattanooga",
-      "away_team": "Samford",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Emory & Henry",
-      "away_team": "Mars Hill",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Greenville",
-      "away_team": "Martin Luther",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Crown",
-      "away_team": "Westminster (MO)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Saint Vincent",
-      "away_team": "Thiel",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Gettysburg",
-      "away_team": "Dickinson",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Muhlenberg",
-      "away_team": "Franklin & Marshall",
+      "home_team": "Cornell",
+      "away_team": "Harvard",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -585,20 +645,14 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Ferris State",
-      "away_team": "Saginaw Valley State",
+      "home_team": "Muhlenberg",
+      "away_team": "Franklin & Marshall",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Ouachita Baptist",
-      "away_team": "Southern Nazarene",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Ithaca",
-      "away_team": "Rochester (NY)",
+      "home_team": "Illinois College",
+      "away_team": "Grinnell",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -609,86 +663,26 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Washburn",
-      "away_team": "Pittsburg State",
+      "home_team": "App State",
+      "away_team": "Old Dominion",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Widener",
-      "away_team": "Albright",
+      "home_team": "Central State",
+      "away_team": "Tuskegee",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Delaware Valley",
-      "away_team": "FDU Florham",
+      "home_team": "Gettysburg",
+      "away_team": "Dickinson",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Lebanon Valley",
-      "away_team": "Stevenson",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "West Virginia State",
-      "away_team": "Concord",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Williams",
-      "away_team": "Bates",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Wesleyan (CT)",
-      "away_team": "Colby",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Trinity (CT)",
-      "away_team": "Hamilton",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Salisbury",
-      "away_team": "Rowan",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Central Connecticut",
-      "away_team": "American International",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Guilford",
-      "away_team": "Bridgewater",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Washington and Lee",
-      "away_team": "Randolph Macon",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Butler",
-      "away_team": "San Diego",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Muskingum",
-      "away_team": "Capital",
+      "home_team": "Ferris State",
+      "away_team": "Saginaw Valley State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -711,44 +705,14 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Macalester",
-      "away_team": "Saint John's (MN)",
+      "home_team": "Muskingum",
+      "away_team": "Capital",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Southern Connecticut State",
-      "away_team": "Monroe",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Averett",
-      "away_team": "Shenandoah",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Hendrix",
-      "away_team": "Centenary (LA)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Valparaiso",
-      "away_team": "Drake",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Clarion",
-      "away_team": "Gannon",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Kentucky State",
-      "away_team": "Miles",
+      "home_team": "Ripon",
+      "away_team": "Lake Forest",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -759,212 +723,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "St. John Fisher",
-      "away_team": "Hartwick",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Chicago",
-      "away_team": "Cornell (IA)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Carleton",
-      "away_team": "St. Scholastica",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Davenport",
-      "away_team": "Northern Michigan",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Hillsdale",
-      "away_team": "Walsh",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "South Dakota",
-      "away_team": "Southern Illinois",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "McKendree",
-      "away_team": "Southwest Baptist",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Upper Iowa",
-      "away_team": "Truman State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Southwestern U",
-      "away_team": "Trinity (TX)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Rose Hulman",
-      "away_team": "Anderson (IN)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Augustana (IL)",
-      "away_team": "Millikin",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Hilbert",
-      "away_team": "St. Lawrence",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Albany State",
-      "away_team": "Lane College",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Carthage",
-      "away_team": "Elmhurst",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Mary Hardin Baylor",
-      "away_team": "Howard Payne",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "McMurry",
-      "away_team": "Hardin Simmons",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Loras",
-      "away_team": "Simpson (IA)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Coe",
-      "away_team": "Central College",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Lindenwood",
-      "away_team": "Southeast Missouri State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "St. Thomas (MN)",
-      "away_team": "Stetson",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Bethel (MN)",
-      "away_team": "Augsburg",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Concordia (MN)",
-      "away_team": "Hamline",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "St. Norbert",
-      "away_team": "Lakeland",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Gustavus Adolphus",
-      "away_team": "St. Olaf",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Elon",
-      "away_team": "Wofford",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Amherst",
-      "away_team": "Middlebury",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "East Texas Baptist",
-      "away_team": "Schreiner",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Eureka",
-      "away_team": "Concordia (WI)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Aurora",
-      "away_team": "Concordia Chicago",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "IU Pennsylvania",
-      "away_team": "Lock Haven",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Huntingdon",
-      "away_team": "Greensboro",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Baldwin Wallace",
-      "away_team": "Ohio Northern",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Norfolk State",
-      "away_team": "Virginia Lynchburg",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Austin",
-      "away_team": "Lyon",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Massachusetts",
-      "away_team": "Miami (OH)",
+      "home_team": "Bemidji State",
+      "away_team": "Wayne State (NE)",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -975,14 +735,122 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Northwestern (MN)",
-      "away_team": "Minnesota Morris",
+      "home_team": "Albany State",
+      "away_team": "Lane College",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Bemidji State",
-      "away_team": "Wayne State (NE)",
+      "home_team": "Kentucky State",
+      "away_team": "Miles",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Austin",
+      "away_team": "Lyon",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Hendrix",
+      "away_team": "Centenary (LA)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Clarion",
+      "away_team": "Gannon",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "St. Norbert",
+      "away_team": "Lakeland",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Hillsdale",
+      "away_team": "Walsh",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Coe",
+      "away_team": "Central College",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Loras",
+      "away_team": "Simpson (IA)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "McMurry",
+      "away_team": "Hardin Simmons",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Mary Hardin Baylor",
+      "away_team": "Howard Payne",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Carthage",
+      "away_team": "Elmhurst",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Augustana (IL)",
+      "away_team": "Millikin",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "South Dakota",
+      "away_team": "Southern Illinois",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Carleton",
+      "away_team": "St. Scholastica",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Chicago",
+      "away_team": "Cornell (IA)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "IU Pennsylvania",
+      "away_team": "Lock Haven",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Southwestern U",
+      "away_team": "Trinity (TX)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Huntingdon",
+      "away_team": "Greensboro",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Northwestern (MN)",
+      "away_team": "Minnesota Morris",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1017,14 +885,140 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Ripon",
-      "away_team": "Lake Forest",
+      "home_team": "St. John Fisher",
+      "away_team": "Hartwick",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Wartburg",
-      "away_team": "Buena Vista",
+      "home_team": "Davenport",
+      "away_team": "Northern Michigan",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "McKendree",
+      "away_team": "Southwest Baptist",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Upper Iowa",
+      "away_team": "Truman State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Rose Hulman",
+      "away_team": "Anderson (IN)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Hilbert",
+      "away_team": "St. Lawrence",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Bethel (MN)",
+      "away_team": "Augsburg",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Concordia (MN)",
+      "away_team": "Hamline",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Macalester",
+      "away_team": "Saint John's (MN)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Gustavus Adolphus",
+      "away_team": "St. Olaf",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Amherst",
+      "away_team": "Middlebury",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Eureka",
+      "away_team": "Concordia (WI)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Aurora",
+      "away_team": "Concordia Chicago",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Baldwin Wallace",
+      "away_team": "Ohio Northern",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Averett",
+      "away_team": "Shenandoah",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Massachusetts",
+      "away_team": "Miami (OH)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Valparaiso",
+      "away_team": "Drake",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Lindenwood",
+      "away_team": "Southeast Missouri State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "St. Thomas (MN)",
+      "away_team": "Stetson",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Elon",
+      "away_team": "Wofford",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "East Texas Baptist",
+      "away_team": "Schreiner",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Norfolk State",
+      "away_team": "Virginia Lynchburg",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Southern Connecticut State",
+      "away_team": "Monroe",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1035,68 +1029,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Missouri Southern State",
-      "away_team": "Emporia State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "The College of New Jersey",
-      "away_team": "Vermont State Castleton",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Jamestown",
-      "away_team": "Minot State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Alcorn State",
-      "away_team": "Arkansas Baptist",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Mercer",
-      "away_team": "Western Carolina",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Weber State",
-      "away_team": "Idaho",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Carroll (WI)",
-      "away_team": "Illinois Wesleyan",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Geneva",
-      "away_team": "Hiram",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Wingate",
-      "away_team": "Tusculum",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Arkansas Monticello",
-      "away_team": "Oklahoma Baptist",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Harding",
-      "away_team": "Southeastern Oklahoma State",
+      "home_team": "Wartburg",
+      "away_team": "Buena Vista",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1107,8 +1041,14 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Winona State",
-      "away_team": "Minnesota State",
+      "home_team": "Geneva",
+      "away_team": "Hiram",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Jamestown",
+      "away_team": "Minot State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1119,8 +1059,26 @@
       "draftkings_line": "Line Pending"
     },
     {
+      "home_team": "Harding",
+      "away_team": "Southeastern Oklahoma State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
       "home_team": "Monmouth (IL)",
       "away_team": "Luther",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Wingate",
+      "away_team": "Tusculum",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Alcorn State",
+      "away_team": "Arkansas Baptist",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1131,80 +1089,44 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Tennessee State",
-      "away_team": "UT Martin",
+      "home_team": "Weber State",
+      "away_team": "Idaho",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Ohio",
-      "away_team": "Central Michigan",
+      "home_team": "The College of New Jersey",
+      "away_team": "Vermont State Castleton",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Michigan State",
-      "away_team": "Illinois",
+      "home_team": "Winona State",
+      "away_team": "Minnesota State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Toledo",
-      "away_team": "Buffalo",
+      "home_team": "Mercer",
+      "away_team": "Western Carolina",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Western Michigan",
-      "away_team": "Kent State",
+      "home_team": "Carroll (WI)",
+      "away_team": "Illinois Wesleyan",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Oklahoma",
-      "away_team": "Texas",
+      "home_team": "Arkansas Monticello",
+      "away_team": "Oklahoma Baptist",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Oregon",
-      "away_team": "UCLA",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Vanderbilt",
-      "away_team": "Ole Miss",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "California",
-      "away_team": "Virginia Tech",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Akron",
-      "away_team": "Eastern Michigan",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Gardner-Webb",
-      "away_team": "Eastern Illinois",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Fordham",
-      "away_team": "Richmond",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Tennessee Tech",
-      "away_team": "Furman",
+      "home_team": "Missouri Southern State",
+      "away_team": "Emporia State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1215,8 +1137,20 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Notre Dame",
-      "away_team": "Stanford",
+      "home_team": "Vanderbilt",
+      "away_team": "Ole Miss",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Oklahoma",
+      "away_team": "Texas",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Tennessee Tech",
+      "away_team": "Furman",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1227,14 +1161,80 @@
       "draftkings_line": "Line Pending"
     },
     {
+      "home_team": "Kansas State",
+      "away_team": "Houston",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Gardner-Webb",
+      "away_team": "Eastern Illinois",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Notre Dame",
+      "away_team": "Stanford",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "California",
+      "away_team": "Virginia Tech",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Oregon",
+      "away_team": "UCLA",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Michigan State",
+      "away_team": "Illinois",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Fordham",
+      "away_team": "Richmond",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Tennessee State",
+      "away_team": "UT Martin",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
       "home_team": "Georgia Tech",
       "away_team": "Duke",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Kansas State",
-      "away_team": "Houston",
+      "home_team": "Toledo",
+      "away_team": "Buffalo",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Ohio",
+      "away_team": "Central Michigan",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Akron",
+      "away_team": "Eastern Michigan",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Western Michigan",
+      "away_team": "Kent State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1245,14 +1245,26 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Northwestern (OK)",
-      "away_team": "Henderson State",
+      "home_team": "Roanoke College",
+      "away_team": "Hampden Sydney",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Lamar",
-      "away_team": "Incarnate Word",
+      "home_team": "Portland State",
+      "away_team": "Utah Tech",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Towson",
+      "away_team": "Stony Brook",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Tiffin",
+      "away_team": "Northwood",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1263,14 +1275,20 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Whittier",
-      "away_team": "Pomona Pitzer",
+      "home_team": "Lamar",
+      "away_team": "Incarnate Word",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Quincy",
-      "away_team": "William Jewell",
+      "home_team": "Northwestern (OK)",
+      "away_team": "Henderson State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Whittier",
+      "away_team": "Pomona Pitzer",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1287,14 +1305,14 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Towson",
-      "away_team": "Stony Brook",
+      "home_team": "West Virginia Wesleyan",
+      "away_team": "Fairmont State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "West Virginia Wesleyan",
-      "away_team": "Fairmont State",
+      "home_team": "Quincy",
+      "away_team": "William Jewell",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1323,32 +1341,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Roanoke College",
-      "away_team": "Hampden Sydney",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Tiffin",
-      "away_team": "Northwood",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Portland State",
-      "away_team": "Utah Tech",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
       "home_team": "Western Oregon",
       "away_team": "Texas A&M-Kingsville",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Ohio State",
-      "away_team": "Maryland",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1359,20 +1353,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Northern Arizona",
-      "away_team": "Montana",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Arkansas Tech",
-      "away_team": "East Central",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Grambling",
-      "away_team": "Jackson State",
+      "home_team": "Ohio State",
+      "away_team": "Maryland",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1383,8 +1365,14 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Kentucky Wesleyan",
-      "away_team": "Lake Erie",
+      "home_team": "Northern Iowa",
+      "away_team": "North Dakota",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Northern Arizona",
+      "away_team": "Montana",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1395,14 +1383,32 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Northern Iowa",
-      "away_team": "North Dakota",
+      "home_team": "Kentucky Wesleyan",
+      "away_team": "Lake Erie",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Eastern Kentucky",
-      "away_team": "West Georgia",
+      "home_team": "Grambling",
+      "away_team": "Jackson State",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Arkansas Tech",
+      "away_team": "East Central",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "West Chester",
+      "away_team": "Shepherd",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Oregon State",
+      "away_team": "San Diego State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1425,8 +1431,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Oregon State",
-      "away_team": "San Diego State",
+      "home_team": "Indianapolis",
+      "away_team": "Missouri S&T",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1443,26 +1449,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Indianapolis",
-      "away_team": "Missouri S&T",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "West Chester",
-      "away_team": "Shepherd",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Wisconsin Lutheran",
-      "away_team": "Benedictine (IL)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Kentucky",
-      "away_team": "LSU",
+      "home_team": "Eastern Kentucky",
+      "away_team": "West Georgia",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1473,56 +1461,8 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Missouri Western",
-      "away_team": "Nebraska Kearney",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Eastern Washington",
-      "away_team": "Northern Colorado",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Wilmington (OH)",
-      "away_team": "Hanover",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "North Central College",
-      "away_team": "Wheaton (IL)",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "UNLV",
-      "away_team": "North Dakota State",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "UTEP",
-      "away_team": "Nevada",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Marshall",
-      "away_team": "Coastal Carolina",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Westminster (PA)",
-      "away_team": "Grove City",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
-      "home_team": "Memphis",
-      "away_team": "UAB",
+      "home_team": "Kentucky",
+      "away_team": "LSU",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1533,32 +1473,62 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Georgia Southern",
-      "away_team": "James Madison",
-      "start_date": "",
-      "draftkings_line": "Georgia Southern -3.0"
-    },
-    {
-      "home_team": "Virginia",
-      "away_team": "Syracuse",
+      "home_team": "UTEP",
+      "away_team": "Nevada",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Louisiana Tech",
-      "away_team": "Louisiana",
+      "home_team": "UNLV",
+      "away_team": "North Dakota State",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Penn State",
-      "away_team": "USC",
+      "home_team": "Wisconsin Lutheran",
+      "away_team": "Benedictine (IL)",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Northern Illinois",
-      "away_team": "Air Force",
+      "home_team": "Eastern Washington",
+      "away_team": "Northern Colorado",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "North Central College",
+      "away_team": "Wheaton (IL)",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Westminster (PA)",
+      "away_team": "Grove City",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Wilmington (OH)",
+      "away_team": "Hanover",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Memphis",
+      "away_team": "UAB",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Missouri Western",
+      "away_team": "Nebraska Kearney",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Marshall",
+      "away_team": "Coastal Carolina",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1569,14 +1539,44 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Utah",
-      "away_team": "Kansas",
+      "home_team": "Louisiana Tech",
+      "away_team": "Louisiana",
       "start_date": "",
-      "draftkings_line": "Utah -2.5"
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Northern Illinois",
+      "away_team": "Air Force",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Georgia Southern",
+      "away_team": "James Madison",
+      "start_date": "",
+      "draftkings_line": "Georgia Southern -2.5"
+    },
+    {
+      "home_team": "Virginia",
+      "away_team": "Syracuse",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Penn State",
+      "away_team": "USC",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "UT Rio Grande Valley",
       "away_team": "SE Louisiana",
+      "start_date": "",
+      "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Purdue",
+      "away_team": "Minnesota",
       "start_date": "",
       "draftkings_line": "Line Pending"
     },
@@ -1593,16 +1593,16 @@
       "draftkings_line": "Line Pending"
     },
     {
-      "home_team": "Purdue",
-      "away_team": "Minnesota",
-      "start_date": "",
-      "draftkings_line": "Line Pending"
-    },
-    {
       "home_team": "Abilene Christian",
       "away_team": "Central Arkansas",
       "start_date": "",
       "draftkings_line": "Line Pending"
+    },
+    {
+      "home_team": "Utah",
+      "away_team": "Kansas",
+      "start_date": "",
+      "draftkings_line": "Utah -2.5"
     },
     {
       "home_team": "Central Washington",
