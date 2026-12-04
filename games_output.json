@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T07:31:47.019694+00:00",
+  "last_updated": "2026-12-04T20:19:22.394865+00:00",
   "games_count": 272,
   "games": [
     {
@@ -30,7 +30,7 @@
       "home_team": "Liberty",
       "away_team": "Sam Houston",
       "start_date": "",
-      "draftkings_line": "Liberty -12.5"
+      "draftkings_line": "Liberty -11.5"
     },
     {
       "home_team": "UTSA",
@@ -1554,7 +1554,7 @@
       "home_team": "Georgia Southern",
       "away_team": "James Madison",
       "start_date": "",
-      "draftkings_line": "Georgia Southern -3.0"
+      "draftkings_line": "Georgia Southern -3.5"
     },
     {
       "home_team": "Virginia",
@@ -1602,7 +1602,7 @@
       "home_team": "Utah",
       "away_team": "Kansas",
       "start_date": "",
-      "draftkings_line": "Utah -2.5"
+      "draftkings_line": "Utah -1.5"
     },
     {
       "home_team": "Central Washington",
