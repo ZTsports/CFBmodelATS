@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T15:15:22.895968+00:00",
+  "last_updated": "2026-12-06T23:55:43.497741+00:00",
   "games_count": 272,
   "games": [
     {
@@ -120,13 +120,13 @@
       "home_team": "Washington",
       "away_team": "Iowa",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Washington -3.5"
     },
     {
       "home_team": "BYU",
       "away_team": "Iowa State",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "BYU +1.5"
     },
     {
       "home_team": "Maine Maritime",
@@ -210,7 +210,7 @@
       "home_team": "Pittsburgh",
       "away_team": "North Carolina",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Pittsburgh +3.5"
     },
     {
       "home_team": "Sacred Heart",
@@ -252,7 +252,7 @@
       "home_team": "Missouri",
       "away_team": "Texas A&M",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Missouri -7.5"
     },
     {
       "home_team": "North Greenville",
@@ -264,7 +264,7 @@
       "home_team": "Nebraska",
       "away_team": "Indiana",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Nebraska +2.5"
     },
     {
       "home_team": "West Virginia",
@@ -354,7 +354,7 @@
       "home_team": "Northwestern",
       "away_team": "Ball State",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Northwestern +1.5"
     },
     {
       "home_team": "Georgetown",
@@ -366,7 +366,7 @@
       "home_team": "Florida",
       "away_team": "South Carolina",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Florida +6.5"
     },
     {
       "home_team": "Delaware State",
@@ -1176,7 +1176,7 @@
       "home_team": "Notre Dame",
       "away_team": "Stanford",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Notre Dame -10.5"
     },
     {
       "home_team": "California",
@@ -1188,7 +1188,7 @@
       "home_team": "Oregon",
       "away_team": "UCLA",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Oregon -1.5"
     },
     {
       "home_team": "Michigan State",
@@ -1410,7 +1410,7 @@
       "home_team": "Oregon State",
       "away_team": "San Diego State",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Oregon State -1.5"
     },
     {
       "home_team": "Bloomsburg",
@@ -1464,7 +1464,7 @@
       "home_team": "Kentucky",
       "away_team": "LSU",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Kentucky -3.5"
     },
     {
       "home_team": "Austin Peay",
@@ -1482,7 +1482,7 @@
       "home_team": "UNLV",
       "away_team": "North Dakota State",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "UNLV -2.5"
     },
     {
       "home_team": "Wisconsin Lutheran",
@@ -1536,13 +1536,13 @@
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Alabama +6.5"
     },
     {
       "home_team": "Louisiana Tech",
       "away_team": "Louisiana",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Louisiana Tech -3.5"
     },
     {
       "home_team": "Northern Illinois",
@@ -1554,13 +1554,13 @@
       "home_team": "Georgia Southern",
       "away_team": "James Madison",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Georgia Southern -7.5"
     },
     {
       "home_team": "Virginia",
       "away_team": "Syracuse",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Virginia -2.5"
     },
     {
       "home_team": "Penn State",
@@ -1602,7 +1602,7 @@
       "home_team": "Utah",
       "away_team": "Kansas",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Utah +3.5"
     },
     {
       "home_team": "Central Washington",
