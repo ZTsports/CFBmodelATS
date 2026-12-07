@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T23:55:43.497741+00:00",
+  "last_updated": "2026-12-07T06:24:44.833287+00:00",
   "games_count": 272,
   "games": [
     {
@@ -264,7 +264,7 @@
       "home_team": "Nebraska",
       "away_team": "Indiana",
       "start_date": "",
-      "draftkings_line": "Nebraska +2.5"
+      "draftkings_line": "Nebraska +3.5"
     },
     {
       "home_team": "West Virginia",
@@ -1482,7 +1482,7 @@
       "home_team": "UNLV",
       "away_team": "North Dakota State",
       "start_date": "",
-      "draftkings_line": "UNLV -2.5"
+      "draftkings_line": "UNLV -3.5"
     },
     {
       "home_team": "Wisconsin Lutheran",
@@ -1560,7 +1560,7 @@
       "home_team": "Virginia",
       "away_team": "Syracuse",
       "start_date": "",
-      "draftkings_line": "Virginia -2.5"
+      "draftkings_line": "Virginia -4.5"
     },
     {
       "home_team": "Penn State",
@@ -1602,7 +1602,7 @@
       "home_team": "Utah",
       "away_team": "Kansas",
       "start_date": "",
-      "draftkings_line": "Utah +3.5"
+      "draftkings_line": "Utah +3.0"
     },
     {
       "home_team": "Central Washington",
