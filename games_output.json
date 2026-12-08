@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:24:44.833287+00:00",
+  "last_updated": "2026-12-08T01:16:09.526218+00:00",
   "games_count": 272,
   "games": [
     {
@@ -120,13 +120,13 @@
       "home_team": "Washington",
       "away_team": "Iowa",
       "start_date": "",
-      "draftkings_line": "Washington -3.5"
+      "draftkings_line": "Washington -4.5"
     },
     {
       "home_team": "BYU",
       "away_team": "Iowa State",
       "start_date": "",
-      "draftkings_line": "BYU +1.5"
+      "draftkings_line": "BYU -1.5"
     },
     {
       "home_team": "Maine Maritime",
@@ -210,7 +210,7 @@
       "home_team": "Pittsburgh",
       "away_team": "North Carolina",
       "start_date": "",
-      "draftkings_line": "Pittsburgh +3.5"
+      "draftkings_line": "Pittsburgh +2.5"
     },
     {
       "home_team": "Sacred Heart",
@@ -222,7 +222,7 @@
       "home_team": "Army",
       "away_team": "Tulane",
       "start_date": "",
-      "draftkings_line": "Army -1.5"
+      "draftkings_line": "Army +1.5"
     },
     {
       "home_team": "Catholic",
@@ -252,7 +252,7 @@
       "home_team": "Missouri",
       "away_team": "Texas A&M",
       "start_date": "",
-      "draftkings_line": "Missouri -7.5"
+      "draftkings_line": "Missouri -2.5"
     },
     {
       "home_team": "North Greenville",
@@ -264,7 +264,7 @@
       "home_team": "Nebraska",
       "away_team": "Indiana",
       "start_date": "",
-      "draftkings_line": "Nebraska +3.5"
+      "draftkings_line": "Nebraska +3.0"
     },
     {
       "home_team": "West Virginia",
@@ -354,7 +354,7 @@
       "home_team": "Northwestern",
       "away_team": "Ball State",
       "start_date": "",
-      "draftkings_line": "Northwestern +1.5"
+      "draftkings_line": "Northwestern -1.5"
     },
     {
       "home_team": "Georgetown",
@@ -366,7 +366,7 @@
       "home_team": "Florida",
       "away_team": "South Carolina",
       "start_date": "",
-      "draftkings_line": "Florida +6.5"
+      "draftkings_line": "Florida +3.0"
     },
     {
       "home_team": "Delaware State",
@@ -1464,7 +1464,7 @@
       "home_team": "Kentucky",
       "away_team": "LSU",
       "start_date": "",
-      "draftkings_line": "Kentucky -3.5"
+      "draftkings_line": "Kentucky -3.0"
     },
     {
       "home_team": "Austin Peay",
@@ -1482,7 +1482,7 @@
       "home_team": "UNLV",
       "away_team": "North Dakota State",
       "start_date": "",
-      "draftkings_line": "UNLV -3.5"
+      "draftkings_line": "UNLV -1.5"
     },
     {
       "home_team": "Wisconsin Lutheran",
@@ -1536,13 +1536,13 @@
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Alabama +6.5"
+      "draftkings_line": "Alabama -12.5"
     },
     {
       "home_team": "Louisiana Tech",
       "away_team": "Louisiana",
       "start_date": "",
-      "draftkings_line": "Louisiana Tech -3.5"
+      "draftkings_line": "Louisiana Tech -2.5"
     },
     {
       "home_team": "Northern Illinois",
@@ -1560,7 +1560,7 @@
       "home_team": "Virginia",
       "away_team": "Syracuse",
       "start_date": "",
-      "draftkings_line": "Virginia -4.5"
+      "draftkings_line": "Virginia -3.5"
     },
     {
       "home_team": "Penn State",
@@ -1626,7 +1626,7 @@
       "home_team": "Fresno State",
       "away_team": "Boise State",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Fresno State -6.0"
     },
     {
       "home_team": "Arizona State",
