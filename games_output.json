@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:01:14.344900+00:00",
+  "last_updated": "2026-12-11T08:54:00.021653+00:00",
   "games_count": 272,
   "games": [
     {
@@ -120,7 +120,7 @@
       "home_team": "Washington",
       "away_team": "Iowa",
       "start_date": "",
-      "draftkings_line": "Washington -4.5"
+      "draftkings_line": "Washington -5.5"
     },
     {
       "home_team": "BYU",
@@ -222,7 +222,7 @@
       "home_team": "Army",
       "away_team": "Tulane",
       "start_date": "",
-      "draftkings_line": "Army +2.5"
+      "draftkings_line": "Army +3.0"
     },
     {
       "home_team": "Catholic",
@@ -252,7 +252,7 @@
       "home_team": "Missouri",
       "away_team": "Texas A&M",
       "start_date": "",
-      "draftkings_line": "Missouri -1.5"
+      "draftkings_line": "Missouri -3.5"
     },
     {
       "home_team": "North Greenville",
@@ -1542,7 +1542,7 @@
       "home_team": "Louisiana Tech",
       "away_team": "Louisiana",
       "start_date": "",
-      "draftkings_line": "Louisiana Tech -2.5"
+      "draftkings_line": "Louisiana Tech -1.5"
     },
     {
       "home_team": "Northern Illinois",
