@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T08:54:00.021653+00:00",
+  "last_updated": "2026-12-12T05:06:52.184846+00:00",
   "games_count": 272,
   "games": [
     {
@@ -210,7 +210,7 @@
       "home_team": "Pittsburgh",
       "away_team": "North Carolina",
       "start_date": "",
-      "draftkings_line": "Pittsburgh +3.0"
+      "draftkings_line": "Pittsburgh +3.5"
     },
     {
       "home_team": "Sacred Heart",
@@ -222,7 +222,7 @@
       "home_team": "Army",
       "away_team": "Tulane",
       "start_date": "",
-      "draftkings_line": "Army +3.0"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Catholic",
@@ -252,7 +252,7 @@
       "home_team": "Missouri",
       "away_team": "Texas A&M",
       "start_date": "",
-      "draftkings_line": "Missouri -3.5"
+      "draftkings_line": "Missouri -3.0"
     },
     {
       "home_team": "North Greenville",
@@ -1134,7 +1134,7 @@
       "home_team": "Navy",
       "away_team": "Tulsa",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Navy -3.0"
     },
     {
       "home_team": "Vanderbilt",
@@ -1482,7 +1482,7 @@
       "home_team": "UNLV",
       "away_team": "North Dakota State",
       "start_date": "",
-      "draftkings_line": "UNLV -1.5"
+      "draftkings_line": "UNLV -2.5"
     },
     {
       "home_team": "Wisconsin Lutheran",
@@ -1542,7 +1542,7 @@
       "home_team": "Louisiana Tech",
       "away_team": "Louisiana",
       "start_date": "",
-      "draftkings_line": "Louisiana Tech -1.5"
+      "draftkings_line": "Louisiana Tech +3.0"
     },
     {
       "home_team": "Northern Illinois",
@@ -1626,7 +1626,7 @@
       "home_team": "Fresno State",
       "away_team": "Boise State",
       "start_date": "",
-      "draftkings_line": "Fresno State -5.5"
+      "draftkings_line": "Fresno State -4.0"
     },
     {
       "home_team": "Arizona State",
