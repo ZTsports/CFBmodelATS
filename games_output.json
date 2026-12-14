@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T11:42:50.297360+00:00",
+  "last_updated": "2026-12-14T03:15:46.157919+00:00",
   "games_count": 272,
   "games": [
     {
@@ -120,7 +120,7 @@
       "home_team": "Washington",
       "away_team": "Iowa",
       "start_date": "",
-      "draftkings_line": "Washington -5.5"
+      "draftkings_line": "Washington -6.0"
     },
     {
       "home_team": "BYU",
@@ -366,7 +366,7 @@
       "home_team": "Florida",
       "away_team": "South Carolina",
       "start_date": "",
-      "draftkings_line": "Florida +3.0"
+      "draftkings_line": "Florida +2.5"
     },
     {
       "home_team": "Delaware State",
@@ -1536,7 +1536,7 @@
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Alabama -13.5"
+      "draftkings_line": "Alabama -14.0"
     },
     {
       "home_team": "Louisiana Tech",
