@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T03:15:46.157919+00:00",
+  "last_updated": "2026-12-15T00:33:07.271004+00:00",
   "games_count": 272,
   "games": [
     {
@@ -1158,7 +1158,7 @@
       "home_team": "North Texas",
       "away_team": "Charlotte",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "North Texas -12.5"
     },
     {
       "home_team": "Kansas State",
@@ -1536,7 +1536,7 @@
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Alabama -14.0"
+      "draftkings_line": "Alabama +4.5"
     },
     {
       "home_team": "Louisiana Tech",
@@ -1626,7 +1626,7 @@
       "home_team": "Fresno State",
       "away_team": "Boise State",
       "start_date": "",
-      "draftkings_line": "Fresno State -4.0"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Arizona State",
