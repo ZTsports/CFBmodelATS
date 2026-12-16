@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T01:54:42.466647+00:00",
+  "last_updated": "2026-12-16T16:42:14.470183+00:00",
   "games_count": 272,
   "games": [
     {
@@ -1158,7 +1158,7 @@
       "home_team": "North Texas",
       "away_team": "Charlotte",
       "start_date": "",
-      "draftkings_line": "North Texas -13.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Kansas State",
@@ -1464,7 +1464,7 @@
       "home_team": "Kentucky",
       "away_team": "LSU",
       "start_date": "",
-      "draftkings_line": "Kentucky -2.5"
+      "draftkings_line": "Kentucky -3.0"
     },
     {
       "home_team": "Austin Peay",
@@ -1536,7 +1536,7 @@
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Alabama +4.0"
+      "draftkings_line": "Alabama +3.5"
     },
     {
       "home_team": "Louisiana Tech",
@@ -1554,7 +1554,7 @@
       "home_team": "Georgia Southern",
       "away_team": "James Madison",
       "start_date": "",
-      "draftkings_line": "Georgia Southern -7.5"
+      "draftkings_line": "Georgia Southern -10.5"
     },
     {
       "home_team": "Virginia",
