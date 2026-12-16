@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:33:07.271004+00:00",
+  "last_updated": "2026-12-16T01:54:42.466647+00:00",
   "games_count": 272,
   "games": [
     {
@@ -126,7 +126,7 @@
       "home_team": "BYU",
       "away_team": "Iowa State",
       "start_date": "",
-      "draftkings_line": "BYU -1.5"
+      "draftkings_line": "BYU +1.5"
     },
     {
       "home_team": "Maine Maritime",
@@ -264,7 +264,7 @@
       "home_team": "Nebraska",
       "away_team": "Indiana",
       "start_date": "",
-      "draftkings_line": "Nebraska +3.0"
+      "draftkings_line": "Nebraska +2.5"
     },
     {
       "home_team": "West Virginia",
@@ -1158,7 +1158,7 @@
       "home_team": "North Texas",
       "away_team": "Charlotte",
       "start_date": "",
-      "draftkings_line": "North Texas -12.5"
+      "draftkings_line": "North Texas -13.5"
     },
     {
       "home_team": "Kansas State",
@@ -1464,7 +1464,7 @@
       "home_team": "Kentucky",
       "away_team": "LSU",
       "start_date": "",
-      "draftkings_line": "Kentucky -3.0"
+      "draftkings_line": "Kentucky -2.5"
     },
     {
       "home_team": "Austin Peay",
@@ -1536,13 +1536,13 @@
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Alabama +4.5"
+      "draftkings_line": "Alabama +4.0"
     },
     {
       "home_team": "Louisiana Tech",
       "away_team": "Louisiana",
       "start_date": "",
-      "draftkings_line": "Louisiana Tech +4.0"
+      "draftkings_line": "Louisiana Tech +7.0"
     },
     {
       "home_team": "Northern Illinois",
