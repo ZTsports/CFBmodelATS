@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T21:35:53.746972+00:00",
+  "last_updated": "2026-12-19T03:53:07.341963+00:00",
   "games_count": 272,
   "games": [
     {
@@ -120,13 +120,13 @@
       "home_team": "Washington",
       "away_team": "Iowa",
       "start_date": "",
-      "draftkings_line": "Washington -8.5"
+      "draftkings_line": "Washington -9.5"
     },
     {
       "home_team": "BYU",
       "away_team": "Iowa State",
       "start_date": "",
-      "draftkings_line": "BYU -1.5"
+      "draftkings_line": "BYU -9.5"
     },
     {
       "home_team": "Maine Maritime",
@@ -1188,7 +1188,7 @@
       "home_team": "Oregon",
       "away_team": "UCLA",
       "start_date": "",
-      "draftkings_line": "Oregon -2.5"
+      "draftkings_line": "Oregon -1.5"
     },
     {
       "home_team": "Michigan State",
@@ -1410,7 +1410,7 @@
       "home_team": "Oregon State",
       "away_team": "San Diego State",
       "start_date": "",
-      "draftkings_line": "Oregon State -2.5"
+      "draftkings_line": "Oregon State -1.5"
     },
     {
       "home_team": "Bloomsburg",
@@ -1536,7 +1536,7 @@
       "home_team": "Alabama",
       "away_team": "Georgia",
       "start_date": "",
-      "draftkings_line": "Alabama -18.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "Louisiana Tech",
