@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T03:41:18.808988+00:00",
+  "last_updated": "2026-12-20T11:38:53.297857+00:00",
   "games_count": 272,
   "games": [
     {
@@ -1176,7 +1176,7 @@
       "home_team": "Notre Dame",
       "away_team": "Stanford",
       "start_date": "",
-      "draftkings_line": "Notre Dame -10.5"
+      "draftkings_line": "Notre Dame -10.0"
     },
     {
       "home_team": "California",
@@ -1602,7 +1602,7 @@
       "home_team": "Utah",
       "away_team": "Kansas",
       "start_date": "",
-      "draftkings_line": "Line Pending"
+      "draftkings_line": "Utah +1.5"
     },
     {
       "home_team": "Central Washington",
