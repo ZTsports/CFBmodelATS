@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:40:57.247553+00:00",
+  "last_updated": "2026-12-27T21:53:17.417926+00:00",
   "games_count": 272,
   "games": [
     {
@@ -1188,7 +1188,7 @@
       "home_team": "Oregon",
       "away_team": "UCLA",
       "start_date": "",
-      "draftkings_line": "Oregon -3.0"
+      "draftkings_line": "Oregon -3.5"
     },
     {
       "home_team": "Michigan State",
@@ -1542,7 +1542,7 @@
       "home_team": "Louisiana Tech",
       "away_team": "Louisiana",
       "start_date": "",
-      "draftkings_line": "Louisiana Tech +8.5"
+      "draftkings_line": "Louisiana Tech +9.5"
     },
     {
       "home_team": "Northern Illinois",
@@ -1560,7 +1560,7 @@
       "home_team": "Virginia",
       "away_team": "Syracuse",
       "start_date": "",
-      "draftkings_line": "Virginia -1.5"
+      "draftkings_line": "Virginia +3.0"
     },
     {
       "home_team": "Penn State",
