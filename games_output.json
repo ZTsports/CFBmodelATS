@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T13:54:20.070953+00:00",
+  "last_updated": "2026-12-31T23:09:57.469500+00:00",
   "games_count": 272,
   "games": [
     {
@@ -252,7 +252,7 @@
       "home_team": "Missouri",
       "away_team": "Texas A&M",
       "start_date": "",
-      "draftkings_line": "Missouri -2.5"
+      "draftkings_line": "Missouri -3.5"
     },
     {
       "home_team": "North Greenville",
@@ -264,7 +264,7 @@
       "home_team": "Nebraska",
       "away_team": "Indiana",
       "start_date": "",
-      "draftkings_line": "Nebraska +2.5"
+      "draftkings_line": "Line Pending"
     },
     {
       "home_team": "West Virginia",
@@ -1176,7 +1176,7 @@
       "home_team": "Notre Dame",
       "away_team": "Stanford",
       "start_date": "",
-      "draftkings_line": "Notre Dame -10.0"
+      "draftkings_line": "Notre Dame -10.5"
     },
     {
       "home_team": "California",
